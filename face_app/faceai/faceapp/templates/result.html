@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Processed Audio</h2>
+<p>Original: {{ audio.original_file.title }}</p>
+<audio controls>
+    <source src="{{ audio.processed_file.url }}" type="audio/wav">
+    Your browser does not support the audio element.
+</audio>
+<a href="{% url 'upload' %}">Upload another</a>
+{% endblock %}
